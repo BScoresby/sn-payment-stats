@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "recap_type": "daily",
+  "period": {
+    "start": "2026-11-28",
+    "end": "2026-11-28",
+    "days": 1,
+    "timezone": "America/Chicago"
+  },
+  "metrics": {
+    "zaplike_actions": 636,
+    "zaplike_sats": 93502,
+    "standard_zap_actions": 540,
+    "standard_zap_sats": 66217,
+    "boost_actions": 19,
+    "boost_sats": 16248,
+    "downzap_actions": 77,
+    "downzap_sats": 11037,
+    "tracked_spend_actions": 1184,
+    "tracked_spending_sats": 153782,
+    "paid_item_creation_actions": 368,
+    "average_daily_unique_zappers": 64.0,
+    "peak_daily_unique_zappers": 64,
+    "reward_sats_distributed": 28148,
+    "reward_recipient_days": 43,
+    "seconds_per_zap": 135.85,
+    "reward_anomaly_flags": []
+  },
+  "post_text": "\u26a1 Stacker News Daily Recap \u26a1\nNovember 28\n\n\u26a1 636 zaps*\n\ud83d\udcb0 93,502 sats zapped\n\ud83d\udcb8 1,184 tracked spend actions\n\ud83d\udcdd 368 paid item creations\n\ud83d\udc65 64 daily unique zappers\n\ud83c\udf81 28,148 reward sats distributed\n\nOne zap every 136 seconds.\n\n*Includes boosts & downzaps.",
+  "post_character_count": 247,
+  "quality_status": "ok",
+  "caveats": [
+    "Zaps include ZAP, BOOST, and DOWN_ZAP action groups.",
+    "Sats-denominated aggregates may include Cowboy Credits and do not prove Lightning settlement.",
+    "Daily unique zappers covers ZAP users only and must not be described as period-level distinct users.",
+    "Reward figures are custodial Stacker News payouts selected by reward_date."
+  ]
+}
