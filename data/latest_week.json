@@ -1,37 +1,37 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T18:44:24Z",
+  "generated_at": "2026-11-30T23:28:01Z",
   "latest_completed_week": {
     "period": {
-      "start": "2026-11-16",
-      "end": "2026-11-22",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
       "days": 7
     },
-    "zap_actions": 5595,
-    "zap_sats": 629998,
-    "tracked_paid_actions": 12426,
-    "content_items_created": 3972,
-    "zaps_per_day": 799.29,
-    "seconds_per_zap": 108.1,
-    "average_zap_sats": 112.6,
-    "average_daily_unique_zappers": 74.14,
-    "peak_daily_unique_zappers": 90,
-    "average_daily_unique_spenders": 169,
-    "zap_share_of_tracked_paid_actions_pct": 45.03,
-    "zaps_per_100_content_items": 140.86,
+    "zap_actions": 4885,
+    "zap_sats": 566278,
+    "tracked_paid_actions": 10570,
+    "content_items_created": 3403,
+    "zaps_per_day": 697.86,
+    "seconds_per_zap": 123.81,
+    "average_zap_sats": 115.92,
+    "average_daily_unique_zappers": 72.86,
+    "peak_daily_unique_zappers": 82,
+    "average_daily_unique_spenders": 159.71,
+    "zap_share_of_tracked_paid_actions_pct": 46.22,
+    "zaps_per_100_content_items": 143.55,
     "quality_status": "ok",
     "warning_days": [],
     "week_over_week_pct": {
-      "zap_actions": -5.76,
-      "zap_sats": -14.47,
-      "tracked_paid_actions": -7.14,
-      "content_items_created": -4.57
+      "zap_actions": -12.69,
+      "zap_sats": -10.11,
+      "tracked_paid_actions": -14.94,
+      "content_items_created": -14.33
     },
     "versus_prior_4_week_average_pct": {
-      "zap_actions": -14.67,
-      "zap_sats": -21.57,
-      "tracked_paid_actions": -8.25,
-      "content_items_created": -7.02
+      "zap_actions": -20.93,
+      "zap_sats": -23.24,
+      "tracked_paid_actions": -19.33,
+      "content_items_created": -18.31
     },
     "records": {
       "zap_actions_all_time_high": false,
@@ -39,7 +39,7 @@
     }
   },
   "analysis_context": {
-    "prior_completed_weeks_available": 23,
+    "prior_completed_weeks_available": 24,
     "global_caveats": [
       "Never describe zap_actions as Lightning transactions without separate settlement data.",
       "Never sum daily_unique_zappers to obtain weekly distinct zappers.",

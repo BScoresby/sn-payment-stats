@@ -1,13 +1,13 @@
 ⚡ Stacker News Daily Recap ⚡
-November 28
+November 29
 
-⚡ 636 zaps*
-💰 93,502 sats zapped
-💸 1,184 tracked spend actions
-📝 368 paid item creations
-👥 64 daily unique zappers
-🎁 28,148 reward sats distributed
+⚡ 653 zaps*
+💰 80,672 sats zapped
+💸 1,270 tracked spend actions
+📝 424 paid item creations
+👥 68 daily unique zappers
+🎁 28,008 reward sats distributed
 
-One zap every 136 seconds.
+One zap every 132 seconds.
 
 *Includes boosts & downzaps.
