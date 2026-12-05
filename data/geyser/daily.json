@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T20:51:53Z",
+  "generated_at": "2026-12-05T20:30:07Z",
   "day_definition": "UTC calendar day, bucketed by payment paidAt",
-  "observation_days": 111,
+  "observation_days": 112,
   "observations": [
     {
       "date_utc": "2026-08-15",
@@ -2997,12 +2997,12 @@
       "payments_by_method": {},
       "coverage_at_update": {
         "confirmation_lag_buffer_days": 2,
-        "contributions_returned": 10,
+        "contributions_returned": 13,
         "direct_payments_included": false,
         "pages": 2,
-        "query_end": "2026-12-03",
-        "query_start": "2026-11-25",
-        "requests": 3,
+        "query_end": "2026-12-04",
+        "query_start": "2026-11-26",
+        "requests": 2,
         "status": "complete"
       }
     },
@@ -3024,12 +3024,12 @@
       "payments_by_method": {},
       "coverage_at_update": {
         "confirmation_lag_buffer_days": 2,
-        "contributions_returned": 10,
+        "contributions_returned": 13,
         "direct_payments_included": false,
         "pages": 2,
-        "query_end": "2026-12-03",
-        "query_start": "2026-11-25",
-        "requests": 3,
+        "query_end": "2026-12-04",
+        "query_start": "2026-11-26",
+        "requests": 2,
         "status": "complete"
       }
     },
@@ -3051,12 +3051,12 @@
       "payments_by_method": {},
       "coverage_at_update": {
         "confirmation_lag_buffer_days": 2,
-        "contributions_returned": 10,
+        "contributions_returned": 13,
         "direct_payments_included": false,
         "pages": 2,
-        "query_end": "2026-12-03",
-        "query_start": "2026-11-25",
-        "requests": 3,
+        "query_end": "2026-12-04",
+        "query_start": "2026-11-26",
+        "requests": 2,
         "status": "complete"
       }
     },
@@ -3078,12 +3078,12 @@
       "payments_by_method": {},
       "coverage_at_update": {
         "confirmation_lag_buffer_days": 2,
-        "contributions_returned": 10,
+        "contributions_returned": 13,
         "direct_payments_included": false,
         "pages": 2,
-        "query_end": "2026-12-03",
-        "query_start": "2026-11-25",
-        "requests": 3,
+        "query_end": "2026-12-04",
+        "query_start": "2026-11-26",
+        "requests": 2,
         "status": "complete"
       }
     },
@@ -3109,12 +3109,12 @@
       },
       "coverage_at_update": {
         "confirmation_lag_buffer_days": 2,
-        "contributions_returned": 10,
+        "contributions_returned": 13,
         "direct_payments_included": false,
         "pages": 2,
-        "query_end": "2026-12-03",
-        "query_start": "2026-11-25",
-        "requests": 3,
+        "query_end": "2026-12-04",
+        "query_start": "2026-11-26",
+        "requests": 2,
         "status": "complete"
       }
     },
@@ -3136,12 +3136,43 @@
       "payments_by_method": {},
       "coverage_at_update": {
         "confirmation_lag_buffer_days": 2,
-        "contributions_returned": 10,
+        "contributions_returned": 13,
         "direct_payments_included": false,
         "pages": 2,
-        "query_end": "2026-12-03",
-        "query_start": "2026-11-25",
-        "requests": 3,
+        "query_end": "2026-12-04",
+        "query_start": "2026-11-26",
+        "requests": 2,
+        "status": "complete"
+      }
+    },
+    {
+      "date_utc": "2026-12-04",
+      "recorded_lightning_contribution_count": 1,
+      "recorded_lightning_payment_count": 1,
+      "recorded_lightning_contribution_sats": 9467,
+      "recorded_lightning_payment_sats": 9940,
+      "recorded_lightning_accounting_amount_paid_sats": 9940,
+      "average_recorded_contribution_sats": 9467.0,
+      "median_recorded_contribution_sats": 9467,
+      "minimum_recorded_contribution_sats": 9467,
+      "maximum_recorded_contribution_sats": 9467,
+      "maximum_recorded_payment_sats": 9940,
+      "recorded_contributions_over_1m_sats": 0,
+      "unique_projects_funded": 1,
+      "payments_by_type": {
+        "LIGHTNING": 1
+      },
+      "payments_by_method": {
+        "STRIKE": 1
+      },
+      "coverage_at_update": {
+        "confirmation_lag_buffer_days": 2,
+        "contributions_returned": 13,
+        "direct_payments_included": false,
+        "pages": 2,
+        "query_end": "2026-12-04",
+        "query_start": "2026-11-26",
+        "requests": 2,
         "status": "complete"
       }
     }
