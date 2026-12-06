@@ -1,64 +1,62 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T18:49:00Z",
+  "generated_at": "2026-12-06T18:45:55Z",
   "latest_completed_reward_week": {
     "period": {
-      "start": "2026-11-23",
-      "end": "2026-11-29",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
       "days": 7
     },
     "source_activity_period": {
-      "start": "2026-11-22",
-      "end": "2026-11-28"
+      "start": "2026-11-29",
+      "end": "2026-12-05"
     },
-    "reward_pool_sats": 204321,
-    "reward_distributed_sats": 204191,
-    "reward_distribution_gap_sats": 130,
-    "average_daily_reward_pool_sats": 29188.71,
-    "average_daily_reward_distributed_sats": 29170.14,
-    "average_daily_unique_reward_recipients": 49.29,
-    "peak_daily_unique_reward_recipients": 59,
-    "reward_recipient_days": 345,
-    "reward_sats_per_recipient_day": 591.86,
+    "reward_pool_sats": 327762,
+    "reward_distributed_sats": 327674,
+    "reward_distribution_gap_sats": 88,
+    "average_daily_reward_pool_sats": 46823.14,
+    "average_daily_reward_distributed_sats": 46810.57,
+    "average_daily_unique_reward_recipients": 56.14,
+    "peak_daily_unique_reward_recipients": 75,
+    "reward_recipient_days": 393,
+    "reward_sats_per_recipient_day": 833.78,
     "reward_sources_msats": {
-      "BOOST": 34072504,
-      "BOUNTY_PAYMENT": 569175,
-      "DONATE": 8064020,
-      "DOWN_ZAP": 81889000,
-      "ITEM_CREATE": 23536400,
-      "ITEM_UPDATE": 137700,
-      "MEDIA_UPLOAD": 60000,
-      "POLL_VOTE": 14406,
-      "PROXY_PAYMENT": 477068,
-      "ZAP": 55501490
+      "BOOST": 71429206,
+      "BOUNTY_PAYMENT": 556800,
+      "DONATE": 16359240,
+      "DOWN_ZAP": 115998000,
+      "ITEM_CREATE": 28254400,
+      "ITEM_UPDATE": 210600,
+      "POLL_VOTE": 22206,
+      "PROXY_PAYMENT": 1038329,
+      "ZAP": 93894101
     },
     "reward_source_shares_pct": {
-      "BOOST": 16.68,
-      "BOUNTY_PAYMENT": 0.28,
-      "DONATE": 3.95,
-      "DOWN_ZAP": 40.08,
-      "ITEM_CREATE": 11.52,
-      "ITEM_UPDATE": 0.07,
-      "MEDIA_UPLOAD": 0.03,
+      "BOOST": 21.79,
+      "BOUNTY_PAYMENT": 0.17,
+      "DONATE": 4.99,
+      "DOWN_ZAP": 35.39,
+      "ITEM_CREATE": 8.62,
+      "ITEM_UPDATE": 0.06,
       "POLL_VOTE": 0.01,
-      "PROXY_PAYMENT": 0.23,
-      "ZAP": 27.16
+      "PROXY_PAYMENT": 0.32,
+      "ZAP": 28.65
     },
-    "boost_and_downzap_reward_share_pct": 56.75,
+    "boost_and_downzap_reward_share_pct": 57.18,
     "quality_status": "ok",
     "warning_days": [],
     "anomaly_days": [],
     "week_over_week_pct": {
-      "reward_pool_sats": -27.88,
-      "reward_distributed_sats": -14.76,
-      "average_daily_unique_reward_recipients": 16.97,
-      "reward_sats_per_recipient_day": -27.11
+      "reward_pool_sats": 60.42,
+      "reward_distributed_sats": 60.47,
+      "average_daily_unique_reward_recipients": 13.9,
+      "reward_sats_per_recipient_day": 40.87
     },
     "versus_prior_4_week_average_pct": {
-      "reward_pool_sats": -40.94,
-      "reward_distributed_sats": -31.71,
-      "average_daily_unique_reward_recipients": 6.09,
-      "reward_sats_per_recipient_day": -34.97
+      "reward_pool_sats": 3.06,
+      "reward_distributed_sats": 16.42,
+      "average_daily_unique_reward_recipients": 20.73,
+      "reward_sats_per_recipient_day": -2.9
     },
     "records": {
       "reward_pool_sats_all_time_high": false,
@@ -66,7 +64,7 @@
     }
   },
   "analysis_context": {
-    "prior_completed_weeks_available": 23,
+    "prior_completed_weeks_available": 24,
     "reward_caveats": [
       "Reward dates are payout dates; reward-source activity occurred on the preceding America/Chicago calendar day.",
       "Reward payouts are custodial SN reward sats and must not be described as confirmed Lightning payments.",
