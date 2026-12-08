@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T02:00:09Z",
+  "generated_at": "2026-12-08T23:33:37Z",
   "period": {
     "start": "2026-11-08",
     "end": "2026-12-07",
@@ -31,7 +31,7 @@
   "collection_status": {
     "latest_run": {
       "schema_version": 1,
-      "collected_at": "2026-12-08T02:00:07Z",
+      "collected_at": "2026-12-08T23:33:34Z",
       "status": "complete",
       "period": {
         "start": "2026-12-01",
@@ -51,7 +51,7 @@
       },
       "requests": 1,
       "retries_used": 0,
-      "duration_ms": 2359,
+      "duration_ms": 2396,
       "pages": 1,
       "contributions_returned": 7,
       "recorded_lightning_payments": 5,
