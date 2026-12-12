@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T03:01:48Z",
+  "generated_at": "2026-12-12T05:52:48Z",
   "day_definition": "UTC calendar day, bucketed by payment paidAt",
-  "observation_days": 117,
+  "observation_days": 119,
   "observations": [
     {
       "date_utc": "2026-08-15",
@@ -3201,8 +3201,8 @@
         "contributions_returned": 8,
         "direct_payments_included": false,
         "pages": 1,
-        "query_end": "2026-12-09",
-        "query_start": "2026-12-01",
+        "query_end": "2026-12-11",
+        "query_start": "2026-12-03",
         "requests": 1,
         "status": "complete"
       }
@@ -3228,8 +3228,8 @@
         "contributions_returned": 8,
         "direct_payments_included": false,
         "pages": 1,
-        "query_end": "2026-12-09",
-        "query_start": "2026-12-01",
+        "query_end": "2026-12-11",
+        "query_start": "2026-12-03",
         "requests": 1,
         "status": "complete"
       }
@@ -3255,8 +3255,8 @@
         "contributions_returned": 8,
         "direct_payments_included": false,
         "pages": 1,
-        "query_end": "2026-12-09",
-        "query_start": "2026-12-01",
+        "query_end": "2026-12-11",
+        "query_start": "2026-12-03",
         "requests": 1,
         "status": "complete"
       }
@@ -3282,8 +3282,8 @@
         "contributions_returned": 8,
         "direct_payments_included": false,
         "pages": 1,
-        "query_end": "2026-12-09",
-        "query_start": "2026-12-01",
+        "query_end": "2026-12-11",
+        "query_start": "2026-12-03",
         "requests": 1,
         "status": "complete"
       }
@@ -3313,8 +3313,66 @@
         "contributions_returned": 8,
         "direct_payments_included": false,
         "pages": 1,
-        "query_end": "2026-12-09",
-        "query_start": "2026-12-01",
+        "query_end": "2026-12-11",
+        "query_start": "2026-12-03",
+        "requests": 1,
+        "status": "complete"
+      }
+    },
+    {
+      "date_utc": "2026-12-10",
+      "recorded_lightning_contribution_count": 3,
+      "recorded_lightning_payment_count": 3,
+      "recorded_lightning_contribution_sats": 29504,
+      "recorded_lightning_payment_sats": 30854,
+      "recorded_lightning_accounting_amount_paid_sats": 30854,
+      "average_recorded_contribution_sats": 9834.667,
+      "median_recorded_contribution_sats": 4190,
+      "minimum_recorded_contribution_sats": 4143,
+      "maximum_recorded_contribution_sats": 21171,
+      "maximum_recorded_payment_sats": 22230,
+      "recorded_contributions_over_1m_sats": 0,
+      "unique_projects_funded": 1,
+      "payments_by_type": {
+        "LIGHTNING": 3
+      },
+      "payments_by_method": {
+        "STRIKE": 3
+      },
+      "coverage_at_update": {
+        "confirmation_lag_buffer_days": 2,
+        "contributions_returned": 8,
+        "direct_payments_included": false,
+        "pages": 1,
+        "query_end": "2026-12-11",
+        "query_start": "2026-12-03",
+        "requests": 1,
+        "status": "complete"
+      }
+    },
+    {
+      "date_utc": "2026-12-11",
+      "recorded_lightning_contribution_count": 0,
+      "recorded_lightning_payment_count": 0,
+      "recorded_lightning_contribution_sats": 0,
+      "recorded_lightning_payment_sats": 0,
+      "recorded_lightning_accounting_amount_paid_sats": 0,
+      "average_recorded_contribution_sats": null,
+      "median_recorded_contribution_sats": null,
+      "minimum_recorded_contribution_sats": null,
+      "maximum_recorded_contribution_sats": null,
+      "maximum_recorded_payment_sats": null,
+      "recorded_contributions_over_1m_sats": 0,
+      "unique_projects_funded": 0,
+      "payments_by_type": {},
+      "payments_by_method": {},
+      "coverage_at_update": {
+        "confirmation_lag_buffer_days": 2,
+        "contributions_returned": 8,
+        "direct_payments_included": false,
+        "pages": 1,
+        "query_end": "2026-12-11",
+        "query_start": "2026-12-03",
         "requests": 1,
         "status": "complete"
       }
