@@ -1,136 +1,14 @@
 {
-  "collected_at": "2026-12-14T01:59:34Z",
+  "collected_at": "2026-12-15T07:44:41Z",
   "source": "https://stacker.news/api/graphql",
   "request": {
-    "from": "2026-11-08T06:00:00Z",
-    "to_exclusive": "2026-12-13T06:00:00Z",
+    "from": "2026-11-10T06:00:00Z",
+    "to_exclusive": "2026-12-15T06:00:00Z",
     "days": 35
   },
   "response": {
     "data": {
       "spending": [
-        {
-          "time": "2026-11-08T06:00:00.000Z",
-          "data": [
-            {
-              "name": "ITEM_CREATE",
-              "value": 10419
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 52
-            },
-            {
-              "name": "ZAP",
-              "value": 83087
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 20912
-            },
-            {
-              "name": "BOOST",
-              "value": 10027
-            },
-            {
-              "name": "DONATE",
-              "value": 952
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 0
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 50000
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 0
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 2163
-            }
-          ]
-        },
-        {
-          "time": "2026-11-09T06:00:00.000Z",
-          "data": [
-            {
-              "name": "ITEM_CREATE",
-              "value": 15317
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 171
-            },
-            {
-              "name": "ZAP",
-              "value": 119043
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 13980
-            },
-            {
-              "name": "BOOST",
-              "value": 12710
-            },
-            {
-              "name": "DONATE",
-              "value": 914
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 7
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 50000
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 0
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 5150
-            }
-          ]
-        },
         {
           "time": "2026-11-10T06:00:00.000Z",
           "data": [
@@ -2143,131 +2021,131 @@
               "value": 0
             }
           ]
+        },
+        {
+          "time": "2026-12-13T06:00:00.000Z",
+          "data": [
+            {
+              "name": "ITEM_CREATE",
+              "value": 9607
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 74
+            },
+            {
+              "name": "ZAP",
+              "value": 56610
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 16869
+            },
+            {
+              "name": "BOOST",
+              "value": 58547
+            },
+            {
+              "name": "DONATE",
+              "value": 290
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 25
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "time": "2026-12-14T06:00:00.000Z",
+          "data": [
+            {
+              "name": "ITEM_CREATE",
+              "value": 12340
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 60
+            },
+            {
+              "name": "ZAP",
+              "value": 103318
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 22220
+            },
+            {
+              "name": "BOOST",
+              "value": 21503
+            },
+            {
+              "name": "DONATE",
+              "value": 967
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 23
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 50000
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 5150
+            }
+          ]
         }
       ],
       "actions": [
-        {
-          "time": "2026-11-08T06:00:00.000Z",
-          "data": [
-            {
-              "name": "ITEM_CREATE",
-              "value": 612
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 87
-            },
-            {
-              "name": "ZAP",
-              "value": 865
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 100
-            },
-            {
-              "name": "BOOST",
-              "value": 15
-            },
-            {
-              "name": "DONATE",
-              "value": 47
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 0
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 1
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 1
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 79
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
-            }
-          ]
-        },
-        {
-          "time": "2026-11-09T06:00:00.000Z",
-          "data": [
-            {
-              "name": "ITEM_CREATE",
-              "value": 713
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 72
-            },
-            {
-              "name": "ZAP",
-              "value": 989
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 110
-            },
-            {
-              "name": "BOOST",
-              "value": 21
-            },
-            {
-              "name": "DONATE",
-              "value": 35
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 7
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 5
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 1
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 83
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
-            }
-          ]
-        },
         {
           "time": "2026-11-10T06:00:00.000Z",
           "data": [
@@ -4280,23 +4158,145 @@
               "value": 0
             }
           ]
+        },
+        {
+          "time": "2026-12-13T06:00:00.000Z",
+          "data": [
+            {
+              "name": "ITEM_CREATE",
+              "value": 386
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 85
+            },
+            {
+              "name": "ZAP",
+              "value": 631
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 65
+            },
+            {
+              "name": "BOOST",
+              "value": 40
+            },
+            {
+              "name": "DONATE",
+              "value": 22
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 25
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 1
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 71
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "time": "2026-12-14T06:00:00.000Z",
+          "data": [
+            {
+              "name": "ITEM_CREATE",
+              "value": 517
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 73
+            },
+            {
+              "name": "ZAP",
+              "value": 751
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 80
+            },
+            {
+              "name": "BOOST",
+              "value": 27
+            },
+            {
+              "name": "DONATE",
+              "value": 21
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 23
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 1
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 100
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
+            }
+          ]
         }
       ],
       "spenders": [
         {
-          "time": "2026-11-08T06:00:00.000Z",
+          "time": "2026-11-10T06:00:00.000Z",
           "data": [
             {
               "name": "TERRITORY_BILLING",
-              "value": 1
-            },
-            {
-              "name": "POLL_VOTE",
               "value": 0
             },
             {
+              "name": "POLL_VOTE",
+              "value": 10
+            },
+            {
               "name": "DONATE",
-              "value": 5
+              "value": 4
             },
             {
               "name": "ITEM_UPDATE",
@@ -4304,133 +4304,27 @@
             },
             {
               "name": "BOOST",
-              "value": 6
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 1
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 139
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 6
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 29
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "ZAP",
-              "value": 79
-            },
-            {
-              "name": "total",
-              "value": 169
-            }
-          ]
-        },
-        {
-          "time": "2026-11-09T06:00:00.000Z",
-          "data": [
-            {
-              "name": "DOWN_ZAP",
-              "value": 5
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "DONATE",
-              "value": 4
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 3
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 7
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 138
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 0
-            },
-            {
-              "name": "BOOST",
-              "value": 8
-            },
-            {
-              "name": "ZAP",
-              "value": 74
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 31
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 34
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 1
-            },
-            {
-              "name": "total",
-              "value": 170
-            }
-          ]
-        },
-        {
-          "time": "2026-11-10T06:00:00.000Z",
-          "data": [
-            {
-              "name": "POLL_VOTE",
               "value": 10
             },
             {
-              "name": "DOWN_ZAP",
-              "value": 7
-            },
-            {
               "name": "TERRITORY_UPDATE",
               "value": 0
             },
             {
-              "name": "TERRITORY_UNARCHIVE",
+              "name": "ITEM_CREATE",
+              "value": 148
+            },
+            {
+              "name": "INVITE_GIFT",
               "value": 0
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 7
             },
             {
               "name": "BOUNTY_PAYMENT",
@@ -4441,36 +4335,12 @@
               "value": 37
             },
             {
-              "name": "ITEM_CREATE",
-              "value": 148
-            },
-            {
-              "name": "TERRITORY_BILLING",
+              "name": "TERRITORY_UNARCHIVE",
               "value": 0
-            },
-            {
-              "name": "DONATE",
-              "value": 4
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "BOOST",
-              "value": 10
             },
             {
               "name": "ZAP",
               "value": 82
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 32
             },
             {
               "name": "total",
@@ -4482,11 +4352,19 @@
           "time": "2026-11-11T06:00:00.000Z",
           "data": [
             {
-              "name": "ZAP",
-              "value": 75
+              "name": "DOWN_ZAP",
+              "value": 6
             },
             {
-              "name": "TERRITORY_UNARCHIVE",
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "DONATE",
+              "value": 5
+            },
+            {
+              "name": "TERRITORY_UPDATE",
               "value": 0
             },
             {
@@ -4498,6 +4376,26 @@
               "value": 0
             },
             {
+              "name": "ITEM_CREATE",
+              "value": 133
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
+              "name": "BOOST",
+              "value": 12
+            },
+            {
+              "name": "ZAP",
+              "value": 75
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 28
+            },
+            {
               "name": "BOUNTY_PAYMENT",
               "value": 0
             },
@@ -4506,36 +4404,8 @@
               "value": 30
             },
             {
-              "name": "DONATE",
-              "value": 5
-            },
-            {
-              "name": "TERRITORY_UPDATE",
+              "name": "TERRITORY_UNARCHIVE",
               "value": 0
-            },
-            {
-              "name": "BOOST",
-              "value": 12
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 28
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 0
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 133
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 6
             },
             {
               "name": "total",
@@ -4547,15 +4417,15 @@
           "time": "2026-11-12T06:00:00.000Z",
           "data": [
             {
-              "name": "DONATE",
-              "value": 5
+              "name": "POLL_VOTE",
+              "value": 36
             },
             {
-              "name": "ITEM_CREATE",
-              "value": 145
+              "name": "DOWN_ZAP",
+              "value": 7
             },
             {
-              "name": "INVITE_GIFT",
+              "name": "TERRITORY_UPDATE",
               "value": 0
             },
             {
@@ -4563,23 +4433,7 @@
               "value": 0
             },
             {
-              "name": "ZAP",
-              "value": 70
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 7
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_BILLING",
+              "name": "BOUNTY_PAYMENT",
               "value": 0
             },
             {
@@ -4587,20 +4441,36 @@
               "value": 32
             },
             {
-              "name": "POLL_VOTE",
-              "value": 36
+              "name": "ITEM_CREATE",
+              "value": 145
             },
             {
-              "name": "ITEM_UPDATE",
-              "value": 37
+              "name": "TERRITORY_BILLING",
+              "value": 0
             },
             {
-              "name": "BOUNTY_PAYMENT",
+              "name": "DONATE",
+              "value": 5
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_CREATE",
               "value": 0
             },
             {
               "name": "BOOST",
               "value": 7
+            },
+            {
+              "name": "ZAP",
+              "value": 70
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 37
             },
             {
               "name": "total",
@@ -4612,36 +4482,12 @@
           "time": "2026-11-13T06:00:00.000Z",
           "data": [
             {
-              "name": "DONATE",
-              "value": 4
-            },
-            {
-              "name": "BOOST",
-              "value": 7
+              "name": "ZAP",
+              "value": 76
             },
             {
               "name": "TERRITORY_UNARCHIVE",
               "value": 0
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 35
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 38
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 131
-            },
-            {
-              "name": "ZAP",
-              "value": 76
             },
             {
               "name": "POLL_VOTE",
@@ -4652,20 +4498,44 @@
               "value": 0
             },
             {
-              "name": "TERRITORY_BILLING",
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 35
+            },
+            {
+              "name": "DONATE",
+              "value": 4
+            },
+            {
+              "name": "TERRITORY_UPDATE",
               "value": 0
             },
             {
-              "name": "DOWN_ZAP",
-              "value": 5
+              "name": "BOOST",
+              "value": 7
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 38
             },
             {
               "name": "INVITE_GIFT",
               "value": 0
             },
             {
-              "name": "TERRITORY_UPDATE",
+              "name": "TERRITORY_BILLING",
               "value": 0
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 131
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 5
             },
             {
               "name": "total",
@@ -4677,6 +4547,34 @@
           "time": "2026-11-14T06:00:00.000Z",
           "data": [
             {
+              "name": "DONATE",
+              "value": 4
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 120
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "ZAP",
+              "value": 68
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 5
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
               "name": "TERRITORY_UPDATE",
               "value": 0
             },
@@ -4685,20 +4583,12 @@
               "value": 0
             },
             {
-              "name": "ZAP",
-              "value": 68
+              "name": "MEDIA_UPLOAD",
+              "value": 35
             },
             {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 5
+              "name": "POLL_VOTE",
+              "value": 2
             },
             {
               "name": "ITEM_UPDATE",
@@ -4709,28 +4599,8 @@
               "value": 0
             },
             {
-              "name": "MEDIA_UPLOAD",
-              "value": 35
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 120
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
               "name": "BOOST",
               "value": 6
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 2
-            },
-            {
-              "name": "DONATE",
-              "value": 4
             },
             {
               "name": "total",
@@ -4742,12 +4612,16 @@
           "time": "2026-11-15T06:00:00.000Z",
           "data": [
             {
-              "name": "INVITE_GIFT",
-              "value": 0
+              "name": "DONATE",
+              "value": 4
             },
             {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
+              "name": "BOOST",
+              "value": 13
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
             },
             {
               "name": "ITEM_UPDATE",
@@ -4758,44 +4632,40 @@
               "value": 28
             },
             {
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 128
+            },
+            {
               "name": "ZAP",
               "value": 79
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 8
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 1
-            },
-            {
-              "name": "BOOST",
-              "value": 13
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 1
-            },
-            {
-              "name": "DONATE",
-              "value": 4
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
             },
             {
               "name": "POLL_VOTE",
               "value": 15
             },
             {
-              "name": "ITEM_CREATE",
-              "value": 128
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 1
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 8
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 1
             },
             {
               "name": "total",
@@ -4807,27 +4677,7 @@
           "time": "2026-11-16T06:00:00.000Z",
           "data": [
             {
-              "name": "ITEM_UPDATE",
-              "value": 32
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 32
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "ZAP",
-              "value": 72
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 29
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
+              "name": "TERRITORY_UPDATE",
               "value": 0
             },
             {
@@ -4835,32 +4685,52 @@
               "value": 0
             },
             {
-              "name": "ITEM_CREATE",
-              "value": 134
+              "name": "ZAP",
+              "value": 72
             },
             {
-              "name": "TERRITORY_UPDATE",
+              "name": "TERRITORY_UNARCHIVE",
               "value": 0
-            },
-            {
-              "name": "DONATE",
-              "value": 3
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 7
-            },
-            {
-              "name": "BOOST",
-              "value": 8
             },
             {
               "name": "INVITE_GIFT",
               "value": 1
             },
             {
+              "name": "DOWN_ZAP",
+              "value": 7
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 32
+            },
+            {
               "name": "BOUNTY_PAYMENT",
               "value": 1
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 32
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 134
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "BOOST",
+              "value": 8
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 29
+            },
+            {
+              "name": "DONATE",
+              "value": 3
             },
             {
               "name": "total",
@@ -4872,8 +4742,8 @@
           "time": "2026-11-17T06:00:00.000Z",
           "data": [
             {
-              "name": "ZAP",
-              "value": 81
+              "name": "INVITE_GIFT",
+              "value": 0
             },
             {
               "name": "BOUNTY_PAYMENT",
@@ -4884,48 +4754,48 @@
               "value": 44
             },
             {
-              "name": "POLL_VOTE",
-              "value": 6
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 7
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 1
-            },
-            {
               "name": "MEDIA_UPLOAD",
               "value": 34
             },
             {
-              "name": "BOOST",
-              "value": 8
-            },
-            {
-              "name": "DONATE",
-              "value": 4
+              "name": "ZAP",
+              "value": 81
             },
             {
               "name": "TERRITORY_UNARCHIVE",
               "value": 0
             },
             {
-              "name": "ITEM_CREATE",
-              "value": 159
+              "name": "DOWN_ZAP",
+              "value": 7
             },
             {
-              "name": "INVITE_GIFT",
-              "value": 0
+              "name": "TERRITORY_BILLING",
+              "value": 1
+            },
+            {
+              "name": "BOOST",
+              "value": 8
             },
             {
               "name": "TERRITORY_UPDATE",
               "value": 0
+            },
+            {
+              "name": "DONATE",
+              "value": 4
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 6
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 159
             },
             {
               "name": "total",
@@ -4937,14 +4807,6 @@
           "time": "2026-11-18T06:00:00.000Z",
           "data": [
             {
-              "name": "TERRITORY_BILLING",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
               "name": "ITEM_UPDATE",
               "value": 34
             },
@@ -4953,12 +4815,12 @@
               "value": 31
             },
             {
-              "name": "BOOST",
-              "value": 8
+              "name": "TERRITORY_CREATE",
+              "value": 0
             },
             {
-              "name": "ITEM_CREATE",
-              "value": 151
+              "name": "ZAP",
+              "value": 90
             },
             {
               "name": "POLL_VOTE",
@@ -4969,28 +4831,36 @@
               "value": 0
             },
             {
-              "name": "DONATE",
-              "value": 4
+              "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 151
             },
             {
               "name": "TERRITORY_UPDATE",
               "value": 0
             },
             {
+              "name": "DONATE",
+              "value": 4
+            },
+            {
               "name": "DOWN_ZAP",
               "value": 5
             },
             {
-              "name": "BOUNTY_PAYMENT",
-              "value": 0
+              "name": "BOOST",
+              "value": 8
             },
             {
               "name": "INVITE_GIFT",
               "value": 0
             },
             {
-              "name": "ZAP",
-              "value": 90
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
             },
             {
               "name": "total",
@@ -5002,12 +4872,20 @@
           "time": "2026-11-19T06:00:00.000Z",
           "data": [
             {
-              "name": "DONATE",
-              "value": 4
+              "name": "ZAP",
+              "value": 65
             },
             {
-              "name": "TERRITORY_BILLING",
-              "value": 1
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 31
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 16
             },
             {
               "name": "DOWN_ZAP",
@@ -5018,43 +4896,35 @@
               "value": 0
             },
             {
-              "name": "ZAP",
-              "value": 65
+              "name": "TERRITORY_BILLING",
+              "value": 1
             },
             {
               "name": "MEDIA_UPLOAD",
               "value": 37
             },
             {
-              "name": "ITEM_CREATE",
-              "value": 143
+              "name": "BOOST",
+              "value": 9
+            },
+            {
+              "name": "DONATE",
+              "value": 4
             },
             {
               "name": "TERRITORY_UNARCHIVE",
               "value": 0
             },
             {
-              "name": "POLL_VOTE",
-              "value": 16
+              "name": "ITEM_CREATE",
+              "value": 143
             },
             {
               "name": "INVITE_GIFT",
               "value": 0
             },
             {
-              "name": "ITEM_UPDATE",
-              "value": 31
-            },
-            {
-              "name": "BOOST",
-              "value": 9
-            },
-            {
               "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
               "value": 0
             },
             {
@@ -5067,20 +4937,16 @@
           "time": "2026-11-20T06:00:00.000Z",
           "data": [
             {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 139
-            },
-            {
               "name": "TERRITORY_BILLING",
               "value": 1
             },
             {
-              "name": "ZAP",
-              "value": 73
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 30
             },
             {
               "name": "MEDIA_UPLOAD",
@@ -5091,36 +4957,40 @@
               "value": 5
             },
             {
-              "name": "DOWN_ZAP",
+              "name": "ITEM_CREATE",
+              "value": 139
+            },
+            {
+              "name": "POLL_VOTE",
               "value": 4
             },
             {
-              "name": "TERRITORY_UPDATE",
+              "name": "TERRITORY_UNARCHIVE",
               "value": 0
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 30
             },
             {
               "name": "DONATE",
               "value": 5
             },
             {
-              "name": "TERRITORY_CREATE",
+              "name": "TERRITORY_UPDATE",
               "value": 0
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 4
             },
             {
               "name": "BOUNTY_PAYMENT",
               "value": 1
             },
             {
-              "name": "POLL_VOTE",
-              "value": 4
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "ZAP",
+              "value": 73
             },
             {
               "name": "total",
@@ -5132,23 +5002,19 @@
           "time": "2026-11-21T06:00:00.000Z",
           "data": [
             {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 24
-            },
-            {
               "name": "DONATE",
               "value": 4
             },
             {
-              "name": "BOOST",
+              "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
+              "name": "DOWN_ZAP",
               "value": 5
             },
             {
-              "name": "INVITE_GIFT",
+              "name": "TERRITORY_CREATE",
               "value": 0
             },
             {
@@ -5156,36 +5022,40 @@
               "value": 70
             },
             {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 0
+              "name": "MEDIA_UPLOAD",
+              "value": 24
             },
             {
               "name": "ITEM_CREATE",
               "value": 108
             },
             {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
               "name": "POLL_VOTE",
               "value": 3
             },
             {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
+              "name": "INVITE_GIFT",
+              "value": 0
             },
             {
               "name": "ITEM_UPDATE",
               "value": 13
             },
             {
-              "name": "DOWN_ZAP",
+              "name": "BOOST",
               "value": 5
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
             },
             {
               "name": "total",
@@ -5197,44 +5067,12 @@
           "time": "2026-11-22T06:00:00.000Z",
           "data": [
             {
-              "name": "TERRITORY_CREATE",
+              "name": "TERRITORY_UNARCHIVE",
               "value": 0
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 1
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 31
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 26
-            },
-            {
-              "name": "BOOST",
-              "value": 6
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
             },
             {
               "name": "ITEM_CREATE",
               "value": 129
-            },
-            {
-              "name": "DONATE",
-              "value": 4
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 6
             },
             {
               "name": "TERRITORY_BILLING",
@@ -5245,12 +5083,44 @@
               "value": 68
             },
             {
-              "name": "POLL_VOTE",
-              "value": 11
+              "name": "MEDIA_UPLOAD",
+              "value": 31
             },
             {
-              "name": "TERRITORY_UNARCHIVE",
+              "name": "BOOST",
+              "value": 6
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 6
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 1
+            },
+            {
+              "name": "INVITE_GIFT",
               "value": 0
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 26
+            },
+            {
+              "name": "DONATE",
+              "value": 4
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 11
             },
             {
               "name": "total",
@@ -5262,26 +5132,6 @@
           "time": "2026-11-23T06:00:00.000Z",
           "data": [
             {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 7
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 1
-            },
-            {
-              "name": "ZAP",
-              "value": 76
-            },
-            {
-              "name": "BOOST",
-              "value": 12
-            },
-            {
               "name": "TERRITORY_UPDATE",
               "value": 0
             },
@@ -5290,19 +5140,31 @@
               "value": 41
             },
             {
-              "name": "ITEM_UPDATE",
-              "value": 26
-            },
-            {
               "name": "DONATE",
               "value": 5
+            },
+            {
+              "name": "BOOST",
+              "value": 12
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "ZAP",
+              "value": 76
             },
             {
               "name": "TERRITORY_CREATE",
               "value": 0
             },
             {
-              "name": "BOUNTY_PAYMENT",
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_BILLING",
               "value": 1
             },
             {
@@ -5314,8 +5176,16 @@
               "value": 6
             },
             {
-              "name": "INVITE_GIFT",
-              "value": 0
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 26
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 7
             },
             {
               "name": "total",
@@ -5331,23 +5201,7 @@
               "value": 0
             },
             {
-              "name": "DOWN_ZAP",
-              "value": 4
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 3
-            },
-            {
-              "name": "DONATE",
-              "value": 4
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 24
-            },
-            {
-              "name": "INVITE_GIFT",
+              "name": "TERRITORY_UPDATE",
               "value": 0
             },
             {
@@ -5355,12 +5209,32 @@
               "value": 31
             },
             {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
+              "name": "ITEM_UPDATE",
+              "value": 24
             },
             {
               "name": "BOOST",
               "value": 9
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 139
+            },
+            {
+              "name": "DONATE",
+              "value": 4
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 4
             },
             {
               "name": "TERRITORY_BILLING",
@@ -5371,15 +5245,11 @@
               "value": 75
             },
             {
+              "name": "POLL_VOTE",
+              "value": 3
+            },
+            {
               "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 139
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
               "value": 0
             },
             {
@@ -5392,7 +5262,47 @@
           "time": "2026-11-25T06:00:00.000Z",
           "data": [
             {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 1
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 7
+            },
+            {
               "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
+              "name": "ZAP",
+              "value": 82
+            },
+            {
+              "name": "BOOST",
+              "value": 8
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 32
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 37
+            },
+            {
+              "name": "DONATE",
+              "value": 3
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
               "value": 0
             },
             {
@@ -5400,51 +5310,11 @@
               "value": 126
             },
             {
-              "name": "ITEM_UPDATE",
-              "value": 37
-            },
-            {
-              "name": "ZAP",
-              "value": 82
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 7
-            },
-            {
-              "name": "BOOST",
-              "value": 8
-            },
-            {
-              "name": "DONATE",
-              "value": 3
-            },
-            {
               "name": "POLL_VOTE",
               "value": 5
             },
             {
               "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 1
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 32
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
               "value": 0
             },
             {
@@ -5457,44 +5327,20 @@
           "time": "2026-11-26T06:00:00.000Z",
           "data": [
             {
-              "name": "DONATE",
-              "value": 5
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 28
-            },
-            {
-              "name": "ZAP",
-              "value": 80
-            },
-            {
-              "name": "TERRITORY_UPDATE",
+              "name": "TERRITORY_CREATE",
               "value": 0
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 4
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 115
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 1
             },
             {
               "name": "DOWN_ZAP",
               "value": 6
             },
             {
-              "name": "TERRITORY_CREATE",
-              "value": 0
+              "name": "POLL_VOTE",
+              "value": 4
             },
             {
-              "name": "BOOST",
-              "value": 7
+              "name": "DONATE",
+              "value": 5
             },
             {
               "name": "ITEM_UPDATE",
@@ -5505,12 +5351,36 @@
               "value": 0
             },
             {
-              "name": "BOUNTY_PAYMENT",
+              "name": "MEDIA_UPLOAD",
+              "value": 28
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "BOOST",
+              "value": 7
+            },
+            {
+              "name": "TERRITORY_BILLING",
               "value": 1
+            },
+            {
+              "name": "ZAP",
+              "value": 80
             },
             {
               "name": "TERRITORY_UNARCHIVE",
               "value": 0
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 115
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
             },
             {
               "name": "total",
@@ -5522,31 +5392,51 @@
           "time": "2026-11-27T06:00:00.000Z",
           "data": [
             {
+              "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
               "name": "ITEM_CREATE",
               "value": 121
-            },
-            {
-              "name": "DONATE",
-              "value": 6
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
-            },
-            {
-              "name": "ZAP",
-              "value": 65
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 14
             },
             {
               "name": "ITEM_UPDATE",
               "value": 21
             },
             {
+              "name": "ZAP",
+              "value": 65
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 5
+            },
+            {
+              "name": "BOOST",
+              "value": 6
+            },
+            {
+              "name": "DONATE",
+              "value": 6
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 14
+            },
+            {
               "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
               "value": 0
             },
             {
@@ -5554,28 +5444,8 @@
               "value": 31
             },
             {
-              "name": "TERRITORY_BILLING",
-              "value": 0
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 5
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "BOOST",
-              "value": 6
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
             },
             {
               "name": "total",
@@ -5587,12 +5457,36 @@
           "time": "2026-11-28T06:00:00.000Z",
           "data": [
             {
-              "name": "TERRITORY_BILLING",
-              "value": 1
+              "name": "DONATE",
+              "value": 5
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 25
+            },
+            {
+              "name": "ZAP",
+              "value": 64
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
             },
             {
               "name": "POLL_VOTE",
               "value": 3
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 116
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 1
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 7
             },
             {
               "name": "TERRITORY_CREATE",
@@ -5603,8 +5497,12 @@
               "value": 10
             },
             {
-              "name": "DONATE",
-              "value": 5
+              "name": "ITEM_UPDATE",
+              "value": 32
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
             },
             {
               "name": "BOUNTY_PAYMENT",
@@ -5613,34 +5511,6 @@
             {
               "name": "TERRITORY_UNARCHIVE",
               "value": 0
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 116
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 32
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 25
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 7
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "ZAP",
-              "value": 64
             },
             {
               "name": "total",
@@ -5652,60 +5522,60 @@
           "time": "2026-11-29T06:00:00.000Z",
           "data": [
             {
-              "name": "BOOST",
-              "value": 5
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
+              "name": "ITEM_CREATE",
+              "value": 126
             },
             {
               "name": "DONATE",
               "value": 5
             },
             {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 126
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_UPDATE",
+              "name": "BOUNTY_PAYMENT",
               "value": 1
             },
             {
-              "name": "MEDIA_UPLOAD",
-              "value": 27
+              "name": "ZAP",
+              "value": 68
             },
             {
               "name": "POLL_VOTE",
               "value": 17
             },
             {
-              "name": "DOWN_ZAP",
-              "value": 7
+              "name": "ITEM_UPDATE",
+              "value": 25
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 27
             },
             {
               "name": "TERRITORY_BILLING",
               "value": 0
             },
             {
-              "name": "ITEM_UPDATE",
-              "value": 25
+              "name": "DOWN_ZAP",
+              "value": 7
             },
             {
-              "name": "ZAP",
-              "value": 68
+              "name": "TERRITORY_UPDATE",
+              "value": 1
+            },
+            {
+              "name": "BOOST",
+              "value": 5
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
             },
             {
               "name": "total",
@@ -5717,15 +5587,39 @@
           "time": "2026-11-30T06:00:00.000Z",
           "data": [
             {
-              "name": "ZAP",
-              "value": 78
+              "name": "TERRITORY_BILLING",
+              "value": 2
             },
             {
-              "name": "TERRITORY_UPDATE",
-              "value": 1
+              "name": "POLL_VOTE",
+              "value": 6
             },
             {
               "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "BOOST",
+              "value": 10
+            },
+            {
+              "name": "DONATE",
+              "value": 4
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 2
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 132
+            },
+            {
+              "name": "INVITE_GIFT",
               "value": 0
             },
             {
@@ -5733,44 +5627,20 @@
               "value": 34
             },
             {
-              "name": "POLL_VOTE",
-              "value": 6
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 2
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 132
-            },
-            {
-              "name": "DONATE",
-              "value": 4
+              "name": "MEDIA_UPLOAD",
+              "value": 35
             },
             {
               "name": "DOWN_ZAP",
               "value": 5
             },
             {
-              "name": "BOOST",
-              "value": 10
+              "name": "TERRITORY_UPDATE",
+              "value": 1
             },
             {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 2
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 35
+              "name": "ZAP",
+              "value": 78
             },
             {
               "name": "total",
@@ -5782,28 +5652,16 @@
           "time": "2026-12-01T06:00:00.000Z",
           "data": [
             {
-              "name": "MEDIA_UPLOAD",
-              "value": 27
+              "name": "BOOST",
+              "value": 10
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
             },
             {
               "name": "BOUNTY_PAYMENT",
               "value": 0
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 1
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "ZAP",
-              "value": 79
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 7
             },
             {
               "name": "DONATE",
@@ -5818,24 +5676,36 @@
               "value": 131
             },
             {
-              "name": "ITEM_UPDATE",
-              "value": 21
-            },
-            {
-              "name": "BOOST",
-              "value": 10
-            },
-            {
-              "name": "INVITE_GIFT",
+              "name": "TERRITORY_UNARCHIVE",
               "value": 0
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 1
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 27
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 0
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 7
             },
             {
               "name": "TERRITORY_BILLING",
               "value": 0
             },
             {
-              "name": "POLL_VOTE",
-              "value": 0
+              "name": "ITEM_UPDATE",
+              "value": 21
+            },
+            {
+              "name": "ZAP",
+              "value": 79
             },
             {
               "name": "total",
@@ -5847,7 +5717,23 @@
           "time": "2026-12-02T06:00:00.000Z",
           "data": [
             {
-              "name": "DOWN_ZAP",
+              "name": "ZAP",
+              "value": 74
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 28
+            },
+            {
+              "name": "POLL_VOTE",
               "value": 6
             },
             {
@@ -5855,19 +5741,27 @@
               "value": 0
             },
             {
+              "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
               "name": "ITEM_CREATE",
               "value": 142
             },
             {
-              "name": "ITEM_UPDATE",
-              "value": 28
+              "name": "DONATE",
+              "value": 3
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 6
             },
             {
               "name": "BOOST",
               "value": 8
             },
             {
-              "name": "TERRITORY_CREATE",
+              "name": "TERRITORY_UNARCHIVE",
               "value": 0
             },
             {
@@ -5875,32 +5769,8 @@
               "value": 0
             },
             {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 6
-            },
-            {
               "name": "MEDIA_UPLOAD",
               "value": 30
-            },
-            {
-              "name": "DONATE",
-              "value": 3
-            },
-            {
-              "name": "ZAP",
-              "value": 74
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 0
             },
             {
               "name": "total",
@@ -5912,16 +5782,52 @@
           "time": "2026-12-03T06:00:00.000Z",
           "data": [
             {
+              "name": "MEDIA_UPLOAD",
+              "value": 38
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 1
+            },
+            {
               "name": "TERRITORY_UNARCHIVE",
               "value": 0
+            },
+            {
+              "name": "ZAP",
+              "value": 96
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 12
+            },
+            {
+              "name": "DONATE",
+              "value": 4
             },
             {
               "name": "TERRITORY_CREATE",
               "value": 0
             },
             {
+              "name": "ITEM_CREATE",
+              "value": 152
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 32
+            },
+            {
               "name": "BOOST",
               "value": 6
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
             },
             {
               "name": "TERRITORY_BILLING",
@@ -5930,42 +5836,6 @@
             {
               "name": "POLL_VOTE",
               "value": 8
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 152
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 12
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 32
-            },
-            {
-              "name": "ZAP",
-              "value": 96
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 1
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 0
-            },
-            {
-              "name": "DONATE",
-              "value": 4
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 38
             },
             {
               "name": "total",
@@ -5977,60 +5847,60 @@
           "time": "2026-12-04T06:00:00.000Z",
           "data": [
             {
-              "name": "ITEM_UPDATE",
-              "value": 36
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "ZAP",
-              "value": 98
-            },
-            {
               "name": "DOWN_ZAP",
               "value": 6
-            },
-            {
-              "name": "BOOST",
-              "value": 7
-            },
-            {
-              "name": "DONATE",
-              "value": 6
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 28
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 154
             },
             {
               "name": "INVITE_GIFT",
               "value": 0
             },
             {
-              "name": "TERRITORY_BILLING",
-              "value": 0
+              "name": "ITEM_CREATE",
+              "value": 154
             },
             {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
+              "name": "ITEM_UPDATE",
+              "value": 36
+            },
+            {
+              "name": "BOOST",
+              "value": 7
             },
             {
               "name": "TERRITORY_CREATE",
               "value": 0
             },
             {
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 28
+            },
+            {
               "name": "MEDIA_UPLOAD",
               "value": 32
+            },
+            {
+              "name": "DONATE",
+              "value": 6
+            },
+            {
+              "name": "ZAP",
+              "value": 98
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 0
             },
             {
               "name": "total",
@@ -6042,31 +5912,31 @@
           "time": "2026-12-05T06:00:00.000Z",
           "data": [
             {
-              "name": "ITEM_CREATE",
-              "value": 145
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
             },
             {
-              "name": "DONATE",
-              "value": 5
+              "name": "TERRITORY_CREATE",
+              "value": 0
             },
             {
               "name": "BOOST",
               "value": 4
             },
             {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
+              "name": "TERRITORY_BILLING",
+              "value": 1
             },
             {
-              "name": "TERRITORY_UPDATE",
-              "value": 2
+              "name": "POLL_VOTE",
+              "value": 3
             },
             {
-              "name": "MEDIA_UPLOAD",
-              "value": 28
+              "name": "ITEM_CREATE",
+              "value": 145
             },
             {
-              "name": "BOUNTY_PAYMENT",
+              "name": "INVITE_GIFT",
               "value": 0
             },
             {
@@ -6074,28 +5944,28 @@
               "value": 7
             },
             {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 1
-            },
-            {
               "name": "ITEM_UPDATE",
               "value": 27
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 3
             },
             {
               "name": "ZAP",
               "value": 80
             },
             {
-              "name": "TERRITORY_CREATE",
+              "name": "TERRITORY_UPDATE",
+              "value": 2
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
               "value": 0
+            },
+            {
+              "name": "DONATE",
+              "value": 5
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 28
             },
             {
               "name": "total",
@@ -6107,40 +5977,48 @@
           "time": "2026-12-06T06:00:00.000Z",
           "data": [
             {
-              "name": "DONATE",
-              "value": 6
-            },
-            {
               "name": "ITEM_UPDATE",
               "value": 26
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 0
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 33
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 5
             },
             {
               "name": "BOUNTY_PAYMENT",
               "value": 1
             },
             {
-              "name": "MEDIA_UPLOAD",
-              "value": 22
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "ZAP",
+              "value": 71
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 5
+            },
+            {
+              "name": "BOOST",
+              "value": 4
+            },
+            {
+              "name": "DONATE",
+              "value": 6
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 33
             },
             {
               "name": "ITEM_CREATE",
               "value": 119
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 0
             },
             {
               "name": "TERRITORY_UPDATE",
@@ -6151,16 +6029,8 @@
               "value": 0
             },
             {
-              "name": "BOOST",
-              "value": 4
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "ZAP",
-              "value": 71
+              "name": "MEDIA_UPLOAD",
+              "value": 22
             },
             {
               "name": "total",
@@ -6172,60 +6042,60 @@
           "time": "2026-12-07T06:00:00.000Z",
           "data": [
             {
-              "name": "POLL_VOTE",
-              "value": 14
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 2
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
+              "name": "ITEM_CREATE",
+              "value": 139
             },
             {
               "name": "DONATE",
               "value": 2
             },
             {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
               "name": "BOOST",
               "value": 7
-            },
-            {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 6
-            },
-            {
-              "name": "TERRITORY_BILLING",
-              "value": 2
-            },
-            {
-              "name": "ZAP",
-              "value": 84
             },
             {
               "name": "TERRITORY_UNARCHIVE",
               "value": 0
             },
             {
-              "name": "ITEM_UPDATE",
-              "value": 28
+              "name": "TERRITORY_UPDATE",
+              "value": 0
             },
             {
               "name": "MEDIA_UPLOAD",
               "value": 33
             },
             {
-              "name": "ITEM_CREATE",
-              "value": 139
+              "name": "BOUNTY_PAYMENT",
+              "value": 2
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 6
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 2
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 28
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 14
+            },
+            {
+              "name": "ZAP",
+              "value": 84
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
             },
             {
               "name": "total",
@@ -6237,27 +6107,23 @@
           "time": "2026-12-08T06:00:00.000Z",
           "data": [
             {
-              "name": "BOUNTY_PAYMENT",
-              "value": 0
+              "name": "DONATE",
+              "value": 3
             },
             {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "MEDIA_UPLOAD",
-              "value": 31
-            },
-            {
-              "name": "ZAP",
-              "value": 82
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 149
+              "name": "ITEM_UPDATE",
+              "value": 37
             },
             {
               "name": "TERRITORY_BILLING",
+              "value": 1
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "POLL_VOTE",
               "value": 1
             },
             {
@@ -6265,12 +6131,24 @@
               "value": 4
             },
             {
-              "name": "POLL_VOTE",
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 31
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 149
+            },
+            {
+              "name": "TERRITORY_UPDATE",
               "value": 1
             },
             {
-              "name": "ITEM_UPDATE",
-              "value": 37
+              "name": "TERRITORY_CREATE",
+              "value": 0
             },
             {
               "name": "BOOST",
@@ -6281,16 +6159,8 @@
               "value": 1
             },
             {
-              "name": "TERRITORY_UPDATE",
-              "value": 1
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "DONATE",
-              "value": 3
+              "name": "ZAP",
+              "value": 82
             },
             {
               "name": "total",
@@ -6306,28 +6176,12 @@
               "value": 11
             },
             {
-              "name": "MEDIA_UPLOAD",
-              "value": 29
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
+              "name": "BOUNTY_PAYMENT",
               "value": 0
-            },
-            {
-              "name": "ITEM_CREATE",
-              "value": 146
             },
             {
               "name": "INVITE_GIFT",
               "value": 0
-            },
-            {
-              "name": "ZAP",
-              "value": 81
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 38
             },
             {
               "name": "DONATE",
@@ -6342,20 +6196,36 @@
               "value": 9
             },
             {
-              "name": "TERRITORY_BILLING",
-              "value": 1
+              "name": "TERRITORY_UPDATE",
+              "value": 0
             },
             {
               "name": "DOWN_ZAP",
               "value": 4
             },
             {
-              "name": "BOUNTY_PAYMENT",
+              "name": "TERRITORY_BILLING",
+              "value": 1
+            },
+            {
+              "name": "ZAP",
+              "value": 81
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
               "value": 0
             },
             {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
+              "name": "ITEM_UPDATE",
+              "value": 38
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 29
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 146
             },
             {
               "name": "total",
@@ -6367,27 +6237,11 @@
           "time": "2026-12-10T06:00:00.000Z",
           "data": [
             {
-              "name": "TERRITORY_BILLING",
-              "value": 0
-            },
-            {
-              "name": "ITEM_UPDATE",
-              "value": 32
-            },
-            {
               "name": "BOUNTY_PAYMENT",
               "value": 0
             },
             {
-              "name": "ZAP",
-              "value": 84
-            },
-            {
-              "name": "DOWN_ZAP",
-              "value": 5
-            },
-            {
-              "name": "TERRITORY_UPDATE",
+              "name": "TERRITORY_CREATE",
               "value": 0
             },
             {
@@ -6395,32 +6249,48 @@
               "value": 26
             },
             {
+              "name": "ZAP",
+              "value": 84
+            },
+            {
               "name": "ITEM_CREATE",
               "value": 131
             },
             {
-              "name": "BOOST",
+              "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
+              "name": "DOWN_ZAP",
               "value": 5
-            },
-            {
-              "name": "TERRITORY_CREATE",
-              "value": 0
-            },
-            {
-              "name": "DONATE",
-              "value": 6
-            },
-            {
-              "name": "INVITE_GIFT",
-              "value": 0
             },
             {
               "name": "POLL_VOTE",
               "value": 22
             },
             {
+              "name": "ITEM_UPDATE",
+              "value": 32
+            },
+            {
+              "name": "BOOST",
+              "value": 5
+            },
+            {
               "name": "TERRITORY_UNARCHIVE",
               "value": 1
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "DONATE",
+              "value": 6
             },
             {
               "name": "total",
@@ -6432,35 +6302,15 @@
           "time": "2026-12-11T06:00:00.000Z",
           "data": [
             {
-              "name": "ZAP",
-              "value": 84
-            },
-            {
-              "name": "TERRITORY_UNARCHIVE",
-              "value": 0
-            },
-            {
-              "name": "DONATE",
-              "value": 4
-            },
-            {
               "name": "POLL_VOTE",
               "value": 5
             },
             {
-              "name": "BOOST",
-              "value": 9
+              "name": "MEDIA_UPLOAD",
+              "value": 31
             },
             {
-              "name": "INVITE_GIFT",
-              "value": 0
-            },
-            {
-              "name": "BOUNTY_PAYMENT",
-              "value": 1
-            },
-            {
-              "name": "TERRITORY_BILLING",
+              "name": "TERRITORY_UNARCHIVE",
               "value": 0
             },
             {
@@ -6468,23 +6318,43 @@
               "value": 137
             },
             {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "ZAP",
+              "value": 84
+            },
+            {
               "name": "ITEM_UPDATE",
               "value": 25
+            },
+            {
+              "name": "DONATE",
+              "value": 4
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "BOOST",
+              "value": 9
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 0
             },
             {
               "name": "DOWN_ZAP",
               "value": 3
             },
             {
-              "name": "MEDIA_UPLOAD",
-              "value": 31
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
             },
             {
               "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "TERRITORY_CREATE",
               "value": 0
             },
             {
@@ -6497,19 +6367,7 @@
           "time": "2026-12-12T06:00:00.000Z",
           "data": [
             {
-              "name": "TERRITORY_UPDATE",
-              "value": 0
-            },
-            {
-              "name": "POLL_VOTE",
-              "value": 0
-            },
-            {
-              "name": "BOOST",
-              "value": 6
-            },
-            {
-              "name": "TERRITORY_CREATE",
+              "name": "TERRITORY_BILLING",
               "value": 0
             },
             {
@@ -6521,16 +6379,158 @@
               "value": 0
             },
             {
+              "name": "ZAP",
+              "value": 82
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 4
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 27
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 117
+            },
+            {
+              "name": "BOOST",
+              "value": 6
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "DONATE",
+              "value": 5
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "total",
+              "value": 158
+            }
+          ]
+        },
+        {
+          "time": "2026-12-13T06:00:00.000Z",
+          "data": [
+            {
+              "name": "ZAP",
+              "value": 73
+            },
+            {
+              "name": "TERRITORY_UNARCHIVE",
+              "value": 0
+            },
+            {
+              "name": "DONATE",
+              "value": 5
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 21
+            },
+            {
+              "name": "BOOST",
+              "value": 4
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_BILLING",
+              "value": 0
+            },
+            {
+              "name": "ITEM_CREATE",
+              "value": 120
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 26
+            },
+            {
+              "name": "DOWN_ZAP",
+              "value": 3
+            },
+            {
+              "name": "MEDIA_UPLOAD",
+              "value": 28
+            },
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 1
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 0
+            },
+            {
+              "name": "total",
+              "value": 155
+            }
+          ]
+        },
+        {
+          "time": "2026-12-14T06:00:00.000Z",
+          "data": [
+            {
+              "name": "TERRITORY_UPDATE",
+              "value": 0
+            },
+            {
+              "name": "POLL_VOTE",
+              "value": 22
+            },
+            {
+              "name": "BOOST",
+              "value": 8
+            },
+            {
+              "name": "TERRITORY_CREATE",
+              "value": 1
+            },
+            {
+              "name": "ITEM_UPDATE",
+              "value": 30
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
+            },
+            {
               "name": "TERRITORY_BILLING",
               "value": 0
             },
             {
               "name": "ZAP",
-              "value": 82
+              "value": 81
             },
             {
               "name": "DONATE",
-              "value": 5
+              "value": 4
             },
             {
               "name": "INVITE_GIFT",
@@ -6542,19 +6542,19 @@
             },
             {
               "name": "ITEM_CREATE",
-              "value": 117
+              "value": 139
             },
             {
               "name": "MEDIA_UPLOAD",
-              "value": 27
+              "value": 40
             },
             {
               "name": "DOWN_ZAP",
-              "value": 4
+              "value": 5
             },
             {
               "name": "total",
-              "value": 158
+              "value": 182
             }
           ]
         }
