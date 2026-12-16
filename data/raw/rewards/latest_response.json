@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-15T07:44:44Z",
+  "collected_at": "2026-12-16T04:46:50Z",
   "source": "https://stacker.news/api/graphql",
   "request": {
     "first_reward_date": "2026-12-13",
@@ -165,11 +165,11 @@
           "data": [
             {
               "name": "TERRITORY_REVENUE",
-              "value": 1157
+              "value": 35782
             },
             {
               "name": "ZAP",
-              "value": 1005
+              "value": 74668
             },
             {
               "name": "REWARD",
@@ -370,7 +370,7 @@
             },
             {
               "name": "ZAP",
-              "value": 11
+              "value": 117
             },
             {
               "name": "REWARD",
@@ -378,7 +378,7 @@
             },
             {
               "name": "TERRITORY_REVENUE",
-              "value": 16
+              "value": 38
             },
             {
               "name": "BOUNTY_PAYMENT",
@@ -386,7 +386,7 @@
             },
             {
               "name": "total",
-              "value": 71
+              "value": 168
             }
           ]
         }

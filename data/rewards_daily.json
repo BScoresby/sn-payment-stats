@@ -3,7 +3,7 @@
   "source": "https://stacker.news/api/graphql",
   "bucket_timezone": "America/Chicago",
   "date_semantics": "reward_date is the payout date; source_activity_date is the preceding America/Chicago day whose activity funded that payout",
-  "updated_at": "2026-12-15T07:44:44Z",
+  "updated_at": "2026-12-16T04:46:50Z",
   "observation_count": 188,
   "observations": [
     {
