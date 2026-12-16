@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "collected_at": "2026-12-16T05:57:22Z",
+  "collected_at": "2026-12-16T21:04:27Z",
   "status": "complete",
   "period": {
     "start": "2026-12-09",
@@ -20,7 +20,7 @@
   },
   "requests": 1,
   "retries_used": 0,
-  "duration_ms": 1519,
+  "duration_ms": 1309,
   "pages": 1,
   "contributions_returned": 4,
   "recorded_lightning_payments": 4,

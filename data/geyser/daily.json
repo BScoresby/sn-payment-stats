@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T05:57:24Z",
+  "generated_at": "2026-12-16T21:04:29Z",
   "day_definition": "UTC calendar day, bucketed by payment paidAt",
   "observation_days": 123,
   "observations": [
