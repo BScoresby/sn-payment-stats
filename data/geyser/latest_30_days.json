@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T17:05:44Z",
+  "generated_at": "2026-12-20T17:20:27Z",
   "period": {
-    "start": "2026-11-19",
-    "end": "2026-12-18",
+    "start": "2026-11-20",
+    "end": "2026-12-19",
     "days": 30,
     "missing_days": [],
     "incomplete_api_coverage_days": []
@@ -31,18 +31,18 @@
   "collection_status": {
     "latest_run": {
       "schema_version": 1,
-      "collected_at": "2026-12-19T17:05:43Z",
+      "collected_at": "2026-12-20T17:20:26Z",
       "status": "complete",
       "period": {
-        "start": "2026-12-12",
-        "end": "2026-12-18",
+        "start": "2026-12-13",
+        "end": "2026-12-19",
         "days": 7,
         "day_definition": "completed UTC days, bucketed by payment paidAt"
       },
       "query_policy": {
         "api_url": "https://api.geyser.fund/graphql",
-        "query_start": "2026-12-10",
-        "query_end": "2026-12-18",
+        "query_start": "2026-12-11",
+        "query_end": "2026-12-19",
         "confirmation_lag_buffer_days": 2,
         "page_size": 10,
         "request_delay_seconds": 2.0,
@@ -51,19 +51,19 @@
       },
       "requests": 1,
       "retries_used": 0,
-      "duration_ms": 1027,
+      "duration_ms": 363,
       "pages": 1,
-      "contributions_returned": 3,
-      "recorded_lightning_payments": 3,
+      "contributions_returned": 0,
+      "recorded_lightning_payments": 0,
       "error": null,
       "daily_payment_counts": {
-        "2026-12-12": 0,
         "2026-12-13": 0,
         "2026-12-14": 0,
         "2026-12-15": 0,
         "2026-12-16": 0,
         "2026-12-17": 0,
-        "2026-12-18": 0
+        "2026-12-18": 0,
+        "2026-12-19": 0
       }
     },
     "quality_status": "ok",
