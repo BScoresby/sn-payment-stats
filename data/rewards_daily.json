@@ -3,8 +3,8 @@
   "source": "https://stacker.news/api/graphql",
   "bucket_timezone": "America/Chicago",
   "date_semantics": "reward_date is the payout date; source_activity_date is the preceding America/Chicago day whose activity funded that payout",
-  "updated_at": "2026-12-20T15:43:00Z",
-  "observation_count": 193,
+  "updated_at": "2026-12-21T19:51:00Z",
+  "observation_count": 194,
   "observations": [
     {
       "reward_date": "2026-06-11",
@@ -4268,6 +4268,29 @@
         "ZAP": 21231426
       },
       "reward_source_total_msats": 34490023,
+      "quality_status": "ok",
+      "quality_warnings": [],
+      "anomaly_flags": []
+    },
+    {
+      "reward_date": "2026-12-21",
+      "source_activity_date": "2026-12-20",
+      "reward_pool_sats": 27471,
+      "reward_distributed_sats": 27471,
+      "reward_distribution_gap_sats": 0,
+      "daily_unique_reward_recipients": 41,
+      "reward_sources_msats": {
+        "BOOST": 3618900,
+        "BOUNTY_PAYMENT": 63000,
+        "DONATE": 1069900,
+        "DOWN_ZAP": 13602000,
+        "ITEM_CREATE": 3175700,
+        "ITEM_UPDATE": 67200,
+        "POLL_VOTE": 1800,
+        "PROXY_PAYMENT": 987,
+        "ZAP": 5871545
+      },
+      "reward_source_total_msats": 27471032,
       "quality_status": "ok",
       "quality_warnings": [],
       "anomaly_flags": []
