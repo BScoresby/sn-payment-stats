@@ -1,13 +1,13 @@
 ⚡ Stacker News Daily Recap ⚡
-December 22
+December 23
 
-⚡ 849 zaps*
-💰 145,215 sats zapped
-💸 1,506 tracked spend actions
-📝 481 paid item creations
-👥 74 daily unique zappers
-🎁 25,700 reward sats distributed
+⚡ 979 zaps*
+💰 197,945 sats zapped
+💸 1,785 tracked spend actions
+📝 563 paid item creations
+👥 76 daily unique zappers
+🎁 40,878 reward sats distributed
 
-One zap every 102 seconds.
+One zap every 88 seconds.
 
 *Includes boosts & downzaps.
