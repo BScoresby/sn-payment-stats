@@ -1,0 +1,529 @@
+{
+  "collected_at": "2026-12-26T16:28:48Z",
+  "source": "https://stacker.news/api/graphql",
+  "request": {
+    "first_reward_date": "2026-12-24",
+    "last_reward_date": "2026-12-26",
+    "days": 3,
+    "detail_batch_size": 7
+  },
+  "growth_response": {
+    "data": {
+      "payouts": [
+        {
+          "time": "2026-12-20T06:00:00.000Z",
+          "data": [
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 28486
+            },
+            {
+              "name": "ZAP",
+              "value": 42700
+            },
+            {
+              "name": "REWARD",
+              "value": 34373
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 2100
+            }
+          ]
+        },
+        {
+          "time": "2026-12-21T06:00:00.000Z",
+          "data": [
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 24962
+            },
+            {
+              "name": "ZAP",
+              "value": 45553
+            },
+            {
+              "name": "REWARD",
+              "value": 27471
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 7100
+            }
+          ]
+        },
+        {
+          "time": "2026-12-22T06:00:00.000Z",
+          "data": [
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 41942
+            },
+            {
+              "name": "ZAP",
+              "value": 74116
+            },
+            {
+              "name": "REWARD",
+              "value": 25700
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "time": "2026-12-23T06:00:00.000Z",
+          "data": [
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 96747
+            },
+            {
+              "name": "ZAP",
+              "value": 59224
+            },
+            {
+              "name": "REWARD",
+              "value": 40878
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 1
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "time": "2026-12-24T06:00:00.000Z",
+          "data": [
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 28151
+            },
+            {
+              "name": "ZAP",
+              "value": 46956
+            },
+            {
+              "name": "REWARD",
+              "value": 55610
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 10000
+            }
+          ]
+        },
+        {
+          "time": "2026-12-25T06:00:00.000Z",
+          "data": [
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 36030
+            },
+            {
+              "name": "ZAP",
+              "value": 89907
+            },
+            {
+              "name": "REWARD",
+              "value": 27442
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 3100
+            }
+          ]
+        },
+        {
+          "time": "2026-12-26T06:00:00.000Z",
+          "data": [
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 21728
+            },
+            {
+              "name": "ZAP",
+              "value": 14529
+            },
+            {
+              "name": "REWARD",
+              "value": 377608
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            }
+          ]
+        }
+      ],
+      "recipients": [
+        {
+          "time": "2026-12-20T06:00:00.000Z",
+          "data": [
+            {
+              "name": "REWARD",
+              "value": 43
+            },
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 35
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
+            },
+            {
+              "name": "ZAP",
+              "value": 95
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "total",
+              "value": 136
+            }
+          ]
+        },
+        {
+          "time": "2026-12-21T06:00:00.000Z",
+          "data": [
+            {
+              "name": "REWARD",
+              "value": 41
+            },
+            {
+              "name": "ZAP",
+              "value": 109
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 35
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 2
+            },
+            {
+              "name": "total",
+              "value": 145
+            }
+          ]
+        },
+        {
+          "time": "2026-12-22T06:00:00.000Z",
+          "data": [
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            },
+            {
+              "name": "ZAP",
+              "value": 115
+            },
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 38
+            },
+            {
+              "name": "REWARD",
+              "value": 45
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "total",
+              "value": 150
+            }
+          ]
+        },
+        {
+          "time": "2026-12-23T06:00:00.000Z",
+          "data": [
+            {
+              "name": "REWARD",
+              "value": 37
+            },
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 36
+            },
+            {
+              "name": "ZAP",
+              "value": 109
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 1
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            },
+            {
+              "name": "total",
+              "value": 139
+            }
+          ]
+        },
+        {
+          "time": "2026-12-24T06:00:00.000Z",
+          "data": [
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 35
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 1
+            },
+            {
+              "name": "REWARD",
+              "value": 43
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "ZAP",
+              "value": 109
+            },
+            {
+              "name": "total",
+              "value": 144
+            }
+          ]
+        },
+        {
+          "time": "2026-12-25T06:00:00.000Z",
+          "data": [
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 38
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 2
+            },
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "ZAP",
+              "value": 108
+            },
+            {
+              "name": "REWARD",
+              "value": 46
+            },
+            {
+              "name": "total",
+              "value": 141
+            }
+          ]
+        },
+        {
+          "time": "2026-12-26T06:00:00.000Z",
+          "data": [
+            {
+              "name": "INVITE_GIFT",
+              "value": 0
+            },
+            {
+              "name": "ZAP",
+              "value": 58
+            },
+            {
+              "name": "REWARD",
+              "value": 47
+            },
+            {
+              "name": "TERRITORY_REVENUE",
+              "value": 31
+            },
+            {
+              "name": "BOUNTY_PAYMENT",
+              "value": 0
+            },
+            {
+              "name": "total",
+              "value": 96
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "detail_responses": [
+    {
+      "dates": [
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26"
+      ],
+      "response": {
+        "data": {
+          "reward_0": [
+            {
+              "total": 55643,
+              "time": "2026-12-24T06:00:00.000Z",
+              "sources": [
+                {
+                  "name": "ITEM_CREATE",
+                  "value": 3906700
+                },
+                {
+                  "name": "ITEM_UPDATE",
+                  "value": 81300
+                },
+                {
+                  "name": "ZAP",
+                  "value": 8414386
+                },
+                {
+                  "name": "DOWN_ZAP",
+                  "value": 12261000
+                },
+                {
+                  "name": "BOOST",
+                  "value": 30227101
+                },
+                {
+                  "name": "DONATE",
+                  "value": 751050
+                },
+                {
+                  "name": "POLL_VOTE",
+                  "value": 1200
+                }
+              ]
+            }
+          ],
+          "reward_1": [
+            {
+              "total": 27625,
+              "time": "2026-12-25T06:00:00.000Z",
+              "sources": [
+                {
+                  "name": "ITEM_CREATE",
+                  "value": 2458000
+                },
+                {
+                  "name": "ITEM_UPDATE",
+                  "value": 43200
+                },
+                {
+                  "name": "ZAP",
+                  "value": 6617597
+                },
+                {
+                  "name": "DOWN_ZAP",
+                  "value": 14136000
+                },
+                {
+                  "name": "BOOST",
+                  "value": 3637800
+                },
+                {
+                  "name": "DONATE",
+                  "value": 398600
+                },
+                {
+                  "name": "PROXY_PAYMENT",
+                  "value": 44545
+                },
+                {
+                  "name": "BOUNTY_PAYMENT",
+                  "value": 289010
+                }
+              ]
+            }
+          ],
+          "reward_2": [
+            {
+              "total": 377609,
+              "time": "2026-12-26T06:00:00.000Z",
+              "sources": [
+                {
+                  "name": "ITEM_CREATE",
+                  "value": 3356200
+                },
+                {
+                  "name": "ITEM_UPDATE",
+                  "value": 16200
+                },
+                {
+                  "name": "ZAP",
+                  "value": 13301836
+                },
+                {
+                  "name": "DOWN_ZAP",
+                  "value": 7162000
+                },
+                {
+                  "name": "BOOST",
+                  "value": 1202400
+                },
+                {
+                  "name": "DONATE",
+                  "value": 352476200
+                },
+                {
+                  "name": "POLL_VOTE",
+                  "value": 2100
+                },
+                {
+                  "name": "PROXY_PAYMENT",
+                  "value": 3714
+                },
+                {
+                  "name": "BOUNTY_PAYMENT",
+                  "value": 88275
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
