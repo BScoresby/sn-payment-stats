@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T16:59:42Z",
+  "generated_at": "2026-12-28T20:53:53Z",
   "week_definition": "Monday through Sunday in America/Chicago daily API buckets",
-  "week_count": 28,
+  "week_count": 29,
   "weeks": [
     {
       "period": {
@@ -1034,6 +1034,43 @@
         "zap_sats": 13.42,
         "tracked_paid_actions": -1.68,
         "content_items_created": -0.61
+      },
+      "records": {
+        "zap_actions_all_time_high": false,
+        "zap_sats_all_time_high": false
+      }
+    },
+    {
+      "period": {
+        "start": "2026-12-21",
+        "end": "2026-12-27",
+        "days": 7
+      },
+      "zap_actions": 5115,
+      "zap_sats": 623149,
+      "tracked_paid_actions": 10486,
+      "content_items_created": 3359,
+      "zaps_per_day": 730.71,
+      "seconds_per_zap": 118.24,
+      "average_zap_sats": 121.83,
+      "average_daily_unique_zappers": 68.43,
+      "peak_daily_unique_zappers": 76,
+      "average_daily_unique_spenders": 158.71,
+      "zap_share_of_tracked_paid_actions_pct": 48.78,
+      "zaps_per_100_content_items": 152.28,
+      "quality_status": "ok",
+      "warning_days": [],
+      "week_over_week_pct": {
+        "zap_actions": -7.87,
+        "zap_sats": -21.22,
+        "tracked_paid_actions": -8.71,
+        "content_items_created": -8.8
+      },
+      "versus_prior_4_week_average_pct": {
+        "zap_actions": -7.61,
+        "zap_sats": -15.53,
+        "tracked_paid_actions": -8.41,
+        "content_items_created": -7.55
       },
       "records": {
         "zap_actions_all_time_high": false,
